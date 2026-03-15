@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smooth Scroll Example</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">MySite</div>
+    <div class="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+    <nav class="nav-menu">
+      <ul>
+        <li><a href="index.html">Menu Toggle</a></li>
+        <li><a href="tab.html">Tab</a></li>
+        <li><a href="accordion.html">Accordion</a></li>
+        <li><a href="smooth_scroll.html">Smooth Scroll</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main style="padding:20px;">
+    <h2>Smooth Scroll Example</h2>
+    <p><a href="#section1">Go to Section 1</a></p>
+    <p><a href="#section2">Go to Section 2</a></p>
+    <p><a href="#section3">Go to Section 3</a></p>
+
+    <h3 id="section1">Section 1</h3>
+    <p>Some content here...</p>
+    <div style="height:600px;"></div>
+
+    <h3 id="section2">Section 2</h3>
+    <p>Some content here...</p>
+    <div style="height:600px;"></div>
+
+    <h3 id="section3">Section 3</h3>
+    <p>Some content here...</p>
+    <div style="height:600px;"></div>
+  </main>
+
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/smooth_scroll.js"></script>
+</body>
+</html>
